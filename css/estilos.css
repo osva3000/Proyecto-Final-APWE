@@ -1,0 +1,36 @@
+body {
+  background: #0f0f14;
+}
+
+.card {
+  background: #191922;
+  border-color: #2b2b38;
+}
+
+.navbar-brand {
+  letter-spacing: 0.15em;
+}
+
+select.form-select {
+  height: calc(1.5em + 0.75rem + 2px);
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+select.form-select::picker-icon {
+  display: none;
+}
+
+.poster-catalogo {
+  height: 260px;
+  object-fit: contain;
+  background: #121219;
+}
+
+.poster-mini {
+  width: 52px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #121219;
+}

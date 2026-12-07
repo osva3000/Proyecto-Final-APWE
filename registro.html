@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro · MovieZone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="registro">
+  <nav class="navbar border-bottom border-secondary px-3 py-2">
+    <span class="navbar-brand fw-bold text-danger mb-0">🎬 MOVIEZONE</span>
+    <div id="menu" class="d-flex flex-wrap gap-2 align-items-center">
+      <a href="login.html" class="btn btn-sm btn-outline-light">Login</a>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="alertaGlobal" class="alert alert-warning d-none" role="alert"></div>
+
+    <section class="mx-auto" style="max-width:440px">
+      <div class="card shadow">
+        <div class="card-body p-4">
+          <h3 class="mb-1">Registro</h3>
+          <p class="text-secondary small mb-3">Crea tu cuenta en MovieZone</p>
+          <form id="registroForm">
+            <div class="mb-3">
+              <label for="regNombre" class="form-label">Nombre</label>
+              <input id="regNombre" type="text" class="form-control" placeholder="Tu nombre completo" required>
+            </div>
+            <div class="mb-3">
+              <label for="regCorreo" class="form-label">Correo</label>
+              <input id="regCorreo" type="email" class="form-control" placeholder="correo@ejemplo.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="regClave" class="form-label">Contraseña</label>
+              <input id="regClave" type="password" class="form-control" placeholder="Mínimo 4 caracteres" minlength="4" required>
+            </div>
+            <div class="mb-3">
+              <label for="regRol" class="form-label">Rol</label>
+              <select id="regRol" class="form-select" required>
+                <option value="cliente">Cliente</option>
+                <option value="soporte">Soporte</option>
+                <option value="moderador">Moderador de reseñas</option>
+                <option value="admin">Administrador</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Crear cuenta</button>
+            <div id="regMensaje" class="mt-3 small"></div>
+          </form>
+        </div>
+      </div>
+      <p class="text-center mt-3">
+        <a href="login.html" class="text-decoration-none">¿Ya tienes cuenta? Ir a Login</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

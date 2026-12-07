@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login · MovieZone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="login">
+  <nav class="navbar border-bottom border-secondary px-3 py-2">
+    <span class="navbar-brand fw-bold text-danger mb-0">🎬 MOVIEZONE</span>
+    <div id="menu" class="d-flex flex-wrap gap-2 align-items-center">
+      <a href="registro.html" class="btn btn-sm btn-outline-light">Registro</a>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="alertaGlobal" class="alert alert-warning d-none" role="alert"></div>
+
+    <section class="mx-auto" style="max-width:440px">
+      <div class="card shadow">
+        <div class="card-body p-4">
+          <h3 class="mb-1">Login</h3>
+          <p class="text-secondary small mb-3">Entra a tu cine</p>
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="loginCorreo" class="form-label">Correo</label>
+              <input id="loginCorreo" type="email" class="form-control" placeholder="correo@ejemplo.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginClave" class="form-label">Contraseña</label>
+              <input id="loginClave" type="password" class="form-control" placeholder="Tu contraseña" required>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">Ingresar</button>
+            <div id="loginMensaje" class="mt-3 small"></div>
+          </form>
+        </div>
+      </div>
+      <p class="text-center mt-3">
+        <a href="registro.html" class="text-decoration-none">¿No tienes cuenta? Ir a Registro</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

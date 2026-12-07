@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listado General · MovieZone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="listado">
+  <nav class="navbar border-bottom border-secondary px-3 py-2">
+    <span class="navbar-brand fw-bold text-danger mb-0">🎬 MOVIEZONE</span>
+    <div id="menu" class="d-flex flex-wrap gap-2 align-items-center"></div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="alertaGlobal" class="alert alert-warning d-none" role="alert"></div>
+
+    <div class="mb-4">
+      <h2 class="mb-0">Listado General de Productos o Servicios</h2>
+      <small class="text-secondary">Sección exclusiva para Administrador</small>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-body">
+        <h6 class="card-title mb-3">Agregar película al listado</h6>
+        <form id="adminProductoForm" class="row g-2 align-items-center">
+          <div class="col-md-5">
+            <input id="adminProdTitulo" type="text" class="form-control" placeholder="Título de la película" required>
+          </div>
+          <div class="col-md-4">
+            <select id="adminProdCategoria" class="form-select" required>
+              <option value="Action">Acción</option>
+              <option value="Comedy">Comedia</option>
+              <option value="Drama">Drama</option>
+              <option value="Horror">Terror</option>
+              <option value="Sci-Fi">Ciencia ficción</option>
+              <option value="Animation">Animación</option>
+              <option value="Adventure">Aventura</option>
+            </select>
+          </div>
+          <div class="col-md-2">
+            <input id="adminProdAnio" type="text" class="form-control" placeholder="Año" value="2025" required>
+          </div>
+          <div class="col-md-1 d-grid">
+            <button type="submit" class="btn btn-danger">+</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="contenidoListado"></div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

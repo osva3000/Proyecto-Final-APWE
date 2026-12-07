@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · MovieZone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="catalogo">
+  <nav class="navbar border-bottom border-secondary px-3 py-2">
+    <span class="navbar-brand fw-bold text-danger mb-0">🎬 MOVIEZONE</span>
+    <div id="menu" class="d-flex flex-wrap gap-2 align-items-center"></div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="alertaGlobal" class="alert alert-warning d-none" role="alert"></div>
+
+    <div class="mb-4">
+      <h2 class="mb-0">Catálogo de Productos o Servicios</h2>
+      <small class="text-secondary">Películas consumidas desde OMDb API</small>
+    </div>
+
+    <article class="row g-2 mb-4 align-items-center">
+      <div class="col-md-5">
+        <input id="filtro" type="text" class="form-control" placeholder="Filtrar por texto o título...">
+      </div>
+      <div class="col-md-3">
+        <select id="generoSelect" class="form-select">
+          <option value="">Todas las categorías</option>
+          <option value="Action">Acción</option>
+          <option value="Comedy">Comedia</option>
+          <option value="Drama">Drama</option>
+          <option value="Horror">Terror</option>
+          <option value="Sci-Fi">Ciencia ficción</option>
+          <option value="Animation">Animación</option>
+          <option value="Adventure">Aventura</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <input id="anio" type="text" class="form-control" placeholder="Año">
+      </div>
+      <div class="col-md-2 d-grid">
+        <button id="buscarBtn" type="button" class="btn btn-primary">Buscar</button>
+      </div>
+    </article>
+
+    <div id="catalogoToast" class="alert alert-success py-2 d-none" role="status"></div>
+    <article id="peliculas" class="row g-4"></article>
+
+    <article class="card card-body mt-5">
+      <h6>¿Problemas? Escríbele a soporte</h6>
+      <div class="input-group">
+        <input id="ticketTexto" class="form-control" placeholder="Describe tu problema">
+        <button id="ticketBtn" type="button" class="btn btn-secondary">Enviar</button>
+      </div>
+      <small id="ticketOk" class="text-success mt-1"></small>
+    </article>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
